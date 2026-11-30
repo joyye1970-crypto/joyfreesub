@@ -6,7 +6,21 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - joyye
   type: vless
-  server: 172.64.190.13
+  server: 8.47.69.0
+  port: 443
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /vl-53580685
+    headers:
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
+- name: 🌐 其他地区 (Other) 02 - joyye
+  type: vless
+  server: 104.19.33.237
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -15,362 +29,79 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 02 - joyye
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - joyye
   type: vless
-  server: 104.17.50.227
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: ws.dhafhdtjdti.site
+  port: 2053
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - joyye
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - joyye
-  type: vless
-  server: 104.21.219.160
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - joyye
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 07 - joyye
-  type: vless
-  server: 104.16.10.185
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - joyye
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 09 - joyye
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 10 - joyye
-  type: vless
-  server: 104.24.225.89
-  port: 443
-  uuid: ded6b789-7b6a-40c5-8ac6-0834065b2f17
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: h3oy24v7nkwv4n7kp-Z.pAGes.dEV
-  network: ws
-  ws-opts:
-    path: /vl/T7JVwvCjRY2gfoMgfat?ed=2560
-    headers:
-      Host: h3oy24v7nkwv4n7kp-z.pages.dev
-- name: 🌐 其他地区 (Other) 11 - joyye
-  type: vless
-  server: 104.19.48.107
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 12 - joyye
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 13 - joyye
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wallweb4.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb4.pages.dev
-- name: 🌐 其他地区 (Other) 14 - joyye
-  type: vless
-  server: 104.16.111.102
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 15 - joyye
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 16 - joyye
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 17 - joyye
-  type: vless
-  server: 141.101.115.1
-  port: 8443
-  uuid: 027076da-bc18-4782-9bd0-507d0c02710f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cf-config-panel.sukot.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: cf-config-panel.sukot.workers.dev
-- name: 🌐 其他地区 (Other) 18 - joyye
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 19 - joyye
-  type: vless
-  server: 104.24.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 20 - joyye
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 21 - joyye
-  type: vless
-  server: 104.17.210.74
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 22 - joyye
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  udp: true
-  tls: false
-  skip-cert-verify: true
+  servername: ws.dhafhdtjdti.site
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🌐 其他地区 (Other) 23 - joyye
+      Host: ws.dhafhdtjdti.site
+- name: 🌐 其他地区 (Other) 04 - joyye
   type: vless
-  server: 188.114.96.3
+  server: 172.64.155.209
   port: 443
-  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: Telegram+channel+:+@pandavpntc
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev
-- name: 🌐 其他地区 (Other) 24 - joyye
-  type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 25 - joyye
+      Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 05 - joyye
   type: vless
-  server: 104.18.42.98
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 172.67.153.64
+  port: 2053
+  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: demsnp.welnax.ir
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /d0420e4972
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 26 - joyye
+      Host: demsnp.welnax.ir
+- name: 🌐 其他地区 (Other) 06 - joyye
   type: vless
-  server: 162.159.254.3
+  server: 104.18.32.47
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: jp3.yohototo.top
+      Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 07 - joyye
+  type: vless
+  server: 172.64.155.209
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -383,25 +114,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - joyye
   - 🌐 其他地区 (Other) 06 - joyye
   - 🌐 其他地区 (Other) 07 - joyye
-  - 🌐 其他地区 (Other) 08 - joyye
-  - 🌐 其他地区 (Other) 09 - joyye
-  - 🌐 其他地区 (Other) 10 - joyye
-  - 🌐 其他地区 (Other) 11 - joyye
-  - 🌐 其他地区 (Other) 12 - joyye
-  - 🌐 其他地区 (Other) 13 - joyye
-  - 🌐 其他地区 (Other) 14 - joyye
-  - 🌐 其他地区 (Other) 15 - joyye
-  - 🌐 其他地区 (Other) 16 - joyye
-  - 🌐 其他地区 (Other) 17 - joyye
-  - 🌐 其他地区 (Other) 18 - joyye
-  - 🌐 其他地区 (Other) 19 - joyye
-  - 🌐 其他地区 (Other) 20 - joyye
-  - 🌐 其他地区 (Other) 21 - joyye
-  - 🌐 其他地区 (Other) 22 - joyye
-  - 🌐 其他地区 (Other) 23 - joyye
-  - 🌐 其他地区 (Other) 24 - joyye
-  - 🌐 其他地区 (Other) 25 - joyye
-  - 🌐 其他地区 (Other) 26 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -414,24 +126,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - joyye
   - 🌐 其他地区 (Other) 06 - joyye
   - 🌐 其他地区 (Other) 07 - joyye
-  - 🌐 其他地区 (Other) 08 - joyye
-  - 🌐 其他地区 (Other) 09 - joyye
-  - 🌐 其他地区 (Other) 10 - joyye
-  - 🌐 其他地区 (Other) 11 - joyye
-  - 🌐 其他地区 (Other) 12 - joyye
-  - 🌐 其他地区 (Other) 13 - joyye
-  - 🌐 其他地区 (Other) 14 - joyye
-  - 🌐 其他地区 (Other) 15 - joyye
-  - 🌐 其他地区 (Other) 16 - joyye
-  - 🌐 其他地区 (Other) 17 - joyye
-  - 🌐 其他地区 (Other) 18 - joyye
-  - 🌐 其他地区 (Other) 19 - joyye
-  - 🌐 其他地区 (Other) 20 - joyye
-  - 🌐 其他地区 (Other) 21 - joyye
-  - 🌐 其他地区 (Other) 22 - joyye
-  - 🌐 其他地区 (Other) 23 - joyye
-  - 🌐 其他地区 (Other) 24 - joyye
-  - 🌐 其他地区 (Other) 25 - joyye
-  - 🌐 其他地区 (Other) 26 - joyye
 rules:
 - MATCH,PROXIES
