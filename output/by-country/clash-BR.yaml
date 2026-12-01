@@ -5,39 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - joyye
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 02 - joyye
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 03 - joyye
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 04 - joyye
   type: vless
   server: platform109.golnamakcert.top
   port: 80
@@ -50,7 +17,7 @@ proxies:
     path: /platform109
     headers:
       Host: platform109.halalkhor.info
-- name: 🇧🇷 BR 05 - joyye
+- name: 🇧🇷 BR 02 - joyye
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -60,19 +27,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 06 - joyye
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 07 - joyye
+  servername: None
+- name: 🇧🇷 BR 03 - joyye
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -82,8 +38,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 08 - joyye
+  servername: xmfhlpy.com
+- name: 🇧🇷 BR 04 - joyye
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 05 - joyye
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -104,9 +71,6 @@ proxy-groups:
   - 🇧🇷 BR 03 - joyye
   - 🇧🇷 BR 04 - joyye
   - 🇧🇷 BR 05 - joyye
-  - 🇧🇷 BR 06 - joyye
-  - 🇧🇷 BR 07 - joyye
-  - 🇧🇷 BR 08 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -117,8 +81,5 @@ proxy-groups:
   - 🇧🇷 BR 03 - joyye
   - 🇧🇷 BR 04 - joyye
   - 🇧🇷 BR 05 - joyye
-  - 🇧🇷 BR 06 - joyye
-  - 🇧🇷 BR 07 - joyye
-  - 🇧🇷 BR 08 - joyye
 rules:
 - MATCH,PROXIES

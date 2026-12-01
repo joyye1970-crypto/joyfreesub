@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 CZ 01 - joyye"
+        "🇯🇵 日本 (Japan) 01 (家宽) - joyye",
+        "🇩🇪 德国 (Germany) 02 (家宽) - joyye"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 CZ 01 - joyye"
+        "🇯🇵 日本 (Japan) 01 (家宽) - joyye",
+        "🇩🇪 德国 (Germany) 02 (家宽) - joyye"
       ],
       "url": "https://www.google.com/generate_204"
     },
