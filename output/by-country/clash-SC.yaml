@@ -6,87 +6,41 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - joyye
   type: vless
-  server: 154.218.15.250
-  port: 2083
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxy-1cu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-1cu.pages.dev
+  servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 02 - joyye
   type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxy-34l.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxy-34l.pages.dev
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - joyye
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 04 - joyye
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 05 - joyye
-  type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 06 - joyye
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 07 - joyye
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 08 - joyye
-  type: vless
-  server: 45.145.56.87
-  port: 443
-  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de.omgcloud.ru
-- name: 🇸🇨 SC 09 - joyye
   type: vless
   server: 45.145.56.134
   port: 443
@@ -105,10 +59,6 @@ proxy-groups:
   - 🇸🇨 SC 03 - joyye
   - 🇸🇨 SC 04 - joyye
   - 🇸🇨 SC 05 - joyye
-  - 🇸🇨 SC 06 - joyye
-  - 🇸🇨 SC 07 - joyye
-  - 🇸🇨 SC 08 - joyye
-  - 🇸🇨 SC 09 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -119,9 +69,5 @@ proxy-groups:
   - 🇸🇨 SC 03 - joyye
   - 🇸🇨 SC 04 - joyye
   - 🇸🇨 SC 05 - joyye
-  - 🇸🇨 SC 06 - joyye
-  - 🇸🇨 SC 07 - joyye
-  - 🇸🇨 SC 08 - joyye
-  - 🇸🇨 SC 09 - joyye
 rules:
 - MATCH,PROXIES
