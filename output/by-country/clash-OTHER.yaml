@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - joyye
   type: vless
-  server: 104.18.37.228
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,33 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 02 - joyye
   type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - joyye
-  type: vless
   server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 04 - joyye
-  type: vless
-  server: 104.26.13.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -63,8 +37,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - joyye
   - 🌐 其他地区 (Other) 02 - joyye
-  - 🌐 其他地区 (Other) 03 - joyye
-  - 🌐 其他地区 (Other) 04 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,7 +44,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - joyye
   - 🌐 其他地区 (Other) 02 - joyye
-  - 🌐 其他地区 (Other) 03 - joyye
-  - 🌐 其他地区 (Other) 04 - joyye
 rules:
 - MATCH,PROXIES
