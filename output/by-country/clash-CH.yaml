@@ -6,6 +6,18 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - joyye
   type: vless
+  server: 84.75.64.48
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 02 - joyye
+  type: vless
   server: 208.69.78.217
   port: 2053
   uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
@@ -15,21 +27,19 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇨🇭 CH 02 - joyye
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  client-fingerprint: random
 - name: 🇨🇭 CH 03 - joyye
-  type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇨🇭 CH 04 - joyye
   type: vless
   server: 208.69.78.217
@@ -41,17 +51,22 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: ios
 - name: 🇨🇭 CH 05 - joyye
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇨🇭 CH 06 - joyye
   type: ss
-  server: 79.127.184.104
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -67,7 +82,7 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: ios
+  client-fingerprint: safari
 - name: 🇨🇭 CH 08 - joyye
   type: ss
   server: 79.127.184.75
@@ -76,16 +91,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 09 - joyye
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇨🇭 CH 10 - joyye
   type: ss
   server: 208.69.78.133
@@ -94,16 +110,19 @@ proxies:
   password: ncIkubmoDGslAA
   udp: true
 - name: 🇨🇭 CH 11 - joyye
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 82.22.36.16
+  port: 2053
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: d-ch2.mixerobxod.site
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-ch2.mixerobxod.site
 - name: 🇨🇭 CH 12 - joyye
   type: vless
   server: 208.69.78.217
@@ -115,10 +134,10 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇨🇭 CH 13 - joyye
   type: ss
-  server: 79.127.184.104
+  server: 23.166.88.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -134,79 +153,13 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 - name: 🇨🇭 CH 15 - joyye
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇨🇭 CH 16 - joyye
   type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 17 - joyye
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 18 - joyye
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 19 - joyye
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇨🇭 CH 20 - joyye
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 CH 21 - joyye
-  type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: leviko-ch0902.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -228,12 +181,6 @@ proxy-groups:
   - 🇨🇭 CH 13 - joyye
   - 🇨🇭 CH 14 - joyye
   - 🇨🇭 CH 15 - joyye
-  - 🇨🇭 CH 16 - joyye
-  - 🇨🇭 CH 17 - joyye
-  - 🇨🇭 CH 18 - joyye
-  - 🇨🇭 CH 19 - joyye
-  - 🇨🇭 CH 20 - joyye
-  - 🇨🇭 CH 21 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -254,11 +201,5 @@ proxy-groups:
   - 🇨🇭 CH 13 - joyye
   - 🇨🇭 CH 14 - joyye
   - 🇨🇭 CH 15 - joyye
-  - 🇨🇭 CH 16 - joyye
-  - 🇨🇭 CH 17 - joyye
-  - 🇨🇭 CH 18 - joyye
-  - 🇨🇭 CH 19 - joyye
-  - 🇨🇭 CH 20 - joyye
-  - 🇨🇭 CH 21 - joyye
 rules:
 - MATCH,PROXIES
