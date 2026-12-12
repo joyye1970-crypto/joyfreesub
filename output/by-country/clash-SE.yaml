@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - joyye
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 153.56.228.241
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
 - name: 🇸🇪 SE 02 - joyye
   type: vmess
   server: 62.93.166.184
@@ -27,17 +28,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 03 - joyye
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 04 - joyye
   type: vmess
   server: 62.93.166.184
@@ -48,7 +48,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 05 - joyye
   type: vmess
   server: 62.93.166.184
@@ -61,18 +61,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 06 - joyye
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇸🇪 SE 07 - joyye
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -83,9 +71,111 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 07 - joyye
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 08 - joyye
   type: vmess
   server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 09 - joyye
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 10 - joyye
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 11 - joyye
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 12 - joyye
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 13 - joyye
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 14 - joyye
+  type: vless
+  server: 77.221.137.39
+  port: 443
+  uuid: 377e99dd-f99a-480f-b55d-481d4bc9ee84
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: servicequote.lucheeebezlimitnoekino.stream
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 77.221.137.39
+- name: 🇸🇪 SE 15 - joyye
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 16 - joyye
+  type: vmess
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -107,6 +197,14 @@ proxy-groups:
   - 🇸🇪 SE 06 - joyye
   - 🇸🇪 SE 07 - joyye
   - 🇸🇪 SE 08 - joyye
+  - 🇸🇪 SE 09 - joyye
+  - 🇸🇪 SE 10 - joyye
+  - 🇸🇪 SE 11 - joyye
+  - 🇸🇪 SE 12 - joyye
+  - 🇸🇪 SE 13 - joyye
+  - 🇸🇪 SE 14 - joyye
+  - 🇸🇪 SE 15 - joyye
+  - 🇸🇪 SE 16 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -120,5 +218,13 @@ proxy-groups:
   - 🇸🇪 SE 06 - joyye
   - 🇸🇪 SE 07 - joyye
   - 🇸🇪 SE 08 - joyye
+  - 🇸🇪 SE 09 - joyye
+  - 🇸🇪 SE 10 - joyye
+  - 🇸🇪 SE 11 - joyye
+  - 🇸🇪 SE 12 - joyye
+  - 🇸🇪 SE 13 - joyye
+  - 🇸🇪 SE 14 - joyye
+  - 🇸🇪 SE 15 - joyye
+  - 🇸🇪 SE 16 - joyye
 rules:
 - MATCH,PROXIES
