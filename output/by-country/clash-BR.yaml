@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇧🇷 BR 02 - joyye
   type: vmess
   server: 103.88.232.55
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇷 BR 03 - joyye
   type: vmess
   server: 103.88.232.55
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇷 BR 04 - joyye
   type: vmess
   server: 103.14.27.207
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇷 BR 05 - joyye
   type: vmess
   server: 103.14.27.207

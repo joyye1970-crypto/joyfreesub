@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - joyye
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -25,12 +25,19 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - joyye
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 140.225.209.182
 - name: 🇦🇪 阿联酋 (UAE) 04 - joyye
   type: ss
   server: 151.241.19.36
@@ -52,13 +59,6 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 06 - joyye
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 07 - joyye
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -71,7 +71,81 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 07 - joyye
+  type: vless
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 140.225.209.182
 - name: 🇦🇪 阿联酋 (UAE) 08 - joyye
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 09 - joyye
+  type: vless
+  server: 140.225.209.182
+  port: 2083
+  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 140.225.209.182
+- name: 🇦🇪 阿联酋 (UAE) 10 - joyye
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 11 - joyye
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 12 - joyye
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 13 - joyye
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -97,6 +171,11 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - joyye
   - 🇦🇪 阿联酋 (UAE) 07 - joyye
   - 🇦🇪 阿联酋 (UAE) 08 - joyye
+  - 🇦🇪 阿联酋 (UAE) 09 - joyye
+  - 🇦🇪 阿联酋 (UAE) 10 - joyye
+  - 🇦🇪 阿联酋 (UAE) 11 - joyye
+  - 🇦🇪 阿联酋 (UAE) 12 - joyye
+  - 🇦🇪 阿联酋 (UAE) 13 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,5 +189,10 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - joyye
   - 🇦🇪 阿联酋 (UAE) 07 - joyye
   - 🇦🇪 阿联酋 (UAE) 08 - joyye
+  - 🇦🇪 阿联酋 (UAE) 09 - joyye
+  - 🇦🇪 阿联酋 (UAE) 10 - joyye
+  - 🇦🇪 阿联酋 (UAE) 11 - joyye
+  - 🇦🇪 阿联酋 (UAE) 12 - joyye
+  - 🇦🇪 阿联酋 (UAE) 13 - joyye
 rules:
 - MATCH,PROXIES
