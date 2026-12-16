@@ -5,6 +5,148 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 02 - joyye
+  type: ss
+  server: 31.77.75.78.sslip.io
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
+  udp: true
+- name: 🇵🇱 PL 03 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 04 - joyye
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.6
+- name: 🇵🇱 PL 05 - joyye
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.6
+- name: 🇵🇱 PL 06 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 07 - joyye
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - joyye
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 10 - joyye
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 11 - joyye
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 12 - joyye
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 13 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 14 - joyye
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 15 - joyye
   type: vless
   server: 144.31.171.1
   port: 443
@@ -13,51 +155,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02 - joyye
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+- name: 🇵🇱 PL 16 - joyye
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - joyye
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 17 - joyye
   type: vless
-  server: 144.31.171.12
+  server: 3642abt.pl4.fernpath.top
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 04 - joyye
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - joyye
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - joyye
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.fernpath.top
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +189,17 @@ proxy-groups:
   - 🇵🇱 PL 04 - joyye
   - 🇵🇱 PL 05 - joyye
   - 🇵🇱 PL 06 - joyye
+  - 🇵🇱 PL 07 - joyye
+  - 🇵🇱 PL 08 - joyye
+  - 🇵🇱 PL 09 - joyye
+  - 🇵🇱 PL 10 - joyye
+  - 🇵🇱 PL 11 - joyye
+  - 🇵🇱 PL 12 - joyye
+  - 🇵🇱 PL 13 - joyye
+  - 🇵🇱 PL 14 - joyye
+  - 🇵🇱 PL 15 - joyye
+  - 🇵🇱 PL 16 - joyye
+  - 🇵🇱 PL 17 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,5 +211,16 @@ proxy-groups:
   - 🇵🇱 PL 04 - joyye
   - 🇵🇱 PL 05 - joyye
   - 🇵🇱 PL 06 - joyye
+  - 🇵🇱 PL 07 - joyye
+  - 🇵🇱 PL 08 - joyye
+  - 🇵🇱 PL 09 - joyye
+  - 🇵🇱 PL 10 - joyye
+  - 🇵🇱 PL 11 - joyye
+  - 🇵🇱 PL 12 - joyye
+  - 🇵🇱 PL 13 - joyye
+  - 🇵🇱 PL 14 - joyye
+  - 🇵🇱 PL 15 - joyye
+  - 🇵🇱 PL 16 - joyye
+  - 🇵🇱 PL 17 - joyye
 rules:
 - MATCH,PROXIES

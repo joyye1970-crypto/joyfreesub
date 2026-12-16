@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - joyye",
+        "🇳🇵 NP 02 - joyye",
+        "🇳🇵 NP 03 - joyye",
+        "🇳🇵 NP 04 - joyye",
+        "🇳🇵 NP 05 - joyye",
+        "🇳🇵 NP 06 - joyye",
+        "🇳🇵 NP 07 - joyye",
+        "🇳🇵 NP 08 - joyye"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - joyye",
+        "🇳🇵 NP 02 - joyye",
+        "🇳🇵 NP 03 - joyye",
+        "🇳🇵 NP 04 - joyye",
+        "🇳🇵 NP 05 - joyye",
+        "🇳🇵 NP 06 - joyye",
+        "🇳🇵 NP 07 - joyye",
+        "🇳🇵 NP 08 - joyye"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - joyye",
+        "🇹🇯 TJ 02 - joyye",
+        "🇹🇯 TJ 03 - joyye",
+        "🇹🇯 TJ 04 - joyye",
+        "🇹🇯 TJ 05 - joyye"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - joyye",
+        "🇹🇯 TJ 02 - joyye",
+        "🇹🇯 TJ 03 - joyye",
+        "🇹🇯 TJ 04 - joyye",
+        "🇹🇯 TJ 05 - joyye"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
