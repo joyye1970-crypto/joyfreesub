@@ -6,72 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - joyye
   type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 02 - joyye
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 03 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 04 - joyye
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 05 - joyye
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.51
-- name: 🇨🇦 加拿大 (Canada) 06 - joyye
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 07 - joyye
-  type: vmess
   server: 178.93.212.170
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,20 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 08 - joyye
+- name: 🇨🇦 加拿大 (Canada) 02 - joyye
   type: vmess
-  server: 178.93.212.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 09 - joyye
-  type: vmess
-  server: 178.93.212.132
+  server: 178.93.212.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -103,338 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 10 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 11 - joyye
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 12 - joyye
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 13 - joyye
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 14 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 15 - joyye
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 16 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 17 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 18 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 19 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 20 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 21 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 22 - joyye
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 23 - joyye
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 24 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 25 - joyye
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 26 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 27 - joyye
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 28 - joyye
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 29 - joyye
-  type: vmess
-  server: 178.93.212.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 30 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 31 - joyye
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 32 - joyye
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 33 - joyye
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 34 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 35 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 36 - joyye
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 37 - joyye
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 38 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 39 - joyye
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 40 - joyye
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 41 - joyye
+- name: 🇨🇦 加拿大 (Canada) 03 - joyye
   type: vmess
   server: 178.93.212.123
   port: 11371
@@ -445,7 +37,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 42 - joyye
+- name: 🇨🇦 加拿大 (Canada) 04 - joyye
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 05 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 06 - joyye
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 07 - joyye
   type: vmess
   server: 178.93.212.125
   port: 1270
@@ -456,9 +81,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 43 - joyye
+- name: 🇨🇦 加拿大 (Canada) 08 - joyye
   type: vmess
-  server: 178.93.212.168
+  server: 178.93.212.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -467,31 +92,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 44 - joyye
+- name: 🇨🇦 加拿大 (Canada) 09 - joyye
   type: vmess
-  server: 178.93.212.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 45 - joyye
+- name: 🇨🇦 加拿大 (Canada) 10 - joyye
   type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 46 - joyye
-  type: vmess
-  server: 178.93.212.222
+  server: 178.93.212.195
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -500,9 +113,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 47 - joyye
+- name: 🇨🇦 加拿大 (Canada) 11 - joyye
   type: vmess
-  server: 178.93.212.96
+  server: 178.93.212.132
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -511,14 +124,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 48 - joyye
+- name: 🇨🇦 加拿大 (Canada) 12 - joyye
   type: ss
-  server: 51.222.12.127
-  port: 445
+  server: 51.79.49.116
+  port: 8882
   cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
+  password: kDWvXYZoTBcGkC4
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 49 - joyye
+- name: 🇨🇦 加拿大 (Canada) 13 - joyye
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -528,20 +141,10 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 50 - joyye
+- name: 🇨🇦 加拿大 (Canada) 14 - joyye
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 51 - joyye
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
+  server: 178.93.212.224
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -549,7 +152,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 52 - joyye
+- name: 🇨🇦 加拿大 (Canada) 15 - joyye
   type: vmess
   server: 178.93.212.51
   port: 11371
@@ -559,41 +162,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 53 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 54 - joyye
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 55 - joyye
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 56 - joyye
+- name: 🇨🇦 加拿大 (Canada) 16 - joyye
   type: vmess
   server: 178.93.212.170
   port: 1270
@@ -604,10 +174,447 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 57 - joyye
+- name: 🇨🇦 加拿大 (Canada) 17 - joyye
+  type: vmess
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 18 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 19 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 20 - joyye
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 21 - joyye
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 22 - joyye
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 23 - joyye
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 24 - joyye
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 25 - joyye
+  type: vmess
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 26 - joyye
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 27 - joyye
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 28 - joyye
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 29 - joyye
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 30 - joyye
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 31 - joyye
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 32 - joyye
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 33 - joyye
   type: vmess
   server: 178.93.212.78
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 34 - joyye
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 35 - joyye
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 36 - joyye
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 37 - joyye
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 38 - joyye
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 39 - joyye
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 40 - joyye
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 41 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 42 - joyye
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 43 - joyye
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 44 - joyye
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 45 - joyye
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 46 - joyye
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 47 - joyye
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 48 - joyye
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 49 - joyye
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 50 - joyye
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 51 - joyye
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 52 - joyye
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 53 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 54 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 55 - joyye
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 56 - joyye
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 57 - joyye
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -627,134 +634,6 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 59 - joyye
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 60 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 61 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 62 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.150
-- name: 🇨🇦 加拿大 (Canada) 63 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 64 - joyye
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 65 - joyye
-  type: vmess
-  server: 178.93.212.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 66 - joyye
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 67 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 68 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 69 - joyye
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 70 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 71 - joyye
-  type: vmess
   server: 178.93.212.116
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -763,19 +642,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 72 - joyye
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 60 - joyye
   type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 73 - joyye
+- name: 🇨🇦 加拿大 (Canada) 61 - joyye
   type: vmess
   server: 178.93.212.222
   port: 11371
@@ -786,7 +664,114 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 74 - joyye
+- name: 🇨🇦 加拿大 (Canada) 62 - joyye
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 63 - joyye
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 64 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 65 - joyye
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 66 - joyye
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 67 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 68 - joyye
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 69 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 70 - joyye
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 71 - joyye
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 72 - joyye
   type: vmess
   server: 178.93.212.24
   port: 11371
@@ -796,10 +781,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 73 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 74 - joyye
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 75 - joyye
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -810,8 +817,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 76 - joyye
   type: vmess
-  server: 178.93.212.80
-  port: 1270
+  server: 178.93.212.114
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -832,8 +839,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 78 - joyye
   type: vmess
-  server: 178.93.212.24
-  port: 11371
+  server: 178.93.212.161
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -843,61 +850,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 79 - joyye
   type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 80 - joyye
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 81 - joyye
-  type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 82 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 83 - joyye
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 84 - joyye
-  type: vmess
   server: 178.93.212.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -907,19 +859,71 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 85 - joyye
+- name: 🇨🇦 加拿大 (Canada) 80 - joyye
   type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 81 - joyye
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 82 - joyye
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 83 - joyye
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 84 - joyye
+  type: ss
+  server: 51.79.85.185
+  port: 8118
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 85 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 86 - joyye
   type: vmess
-  server: 178.93.212.125
+  server: 178.93.212.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -930,7 +934,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 87 - joyye
   type: vmess
-  server: 178.93.212.80
+  server: 178.93.212.224
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -941,8 +945,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 88 - joyye
   type: vmess
-  server: 178.93.212.233
-  port: 1270
+  server: 178.93.212.51
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -951,72 +955,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 89 - joyye
-  type: vmess
-  server: 178.93.212.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 90 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 91 - joyye
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 92 - joyye
-  type: vmess
-  server: 178.93.212.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 93 - joyye
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 94 - joyye
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 95 - joyye
   type: vmess
   server: 178.93.212.231
   port: 11371
@@ -1027,195 +965,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 96 - joyye
-  type: ss
-  server: 192.99.151.230
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 97 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 98 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 99 - joyye
-  type: vmess
-  server: 178.93.212.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 100 - joyye
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 101 - joyye
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 102 - joyye
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 103 - joyye
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 104 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 105 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 106 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 107 - joyye
-  type: vmess
-  server: 178.93.212.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 108 - joyye
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 109 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 110 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 111 - joyye
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 112 - joyye
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 113 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 114 - joyye
+- name: 🇨🇦 加拿大 (Canada) 90 - joyye
   type: vmess
   server: 178.93.212.51
   port: 11371
@@ -1225,18 +975,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 115 - joyye
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 116 - joyye
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 91 - joyye
   type: vmess
-  server: 178.93.212.224
-  port: 1270
+  server: 178.93.212.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1244,20 +987,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 117 - joyye
+- name: 🇨🇦 加拿大 (Canada) 92 - joyye
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 118 - joyye
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
+  server: 178.93.212.224
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1265,176 +998,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 119 - joyye
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 120 - joyye
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 121 - joyye
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 122 - joyye
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 123 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 124 - joyye
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 125 - joyye
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 126 - joyye
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 127 - joyye
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 128 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 129 - joyye
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 130 - joyye
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 131 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 132 - joyye
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 133 - joyye
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 134 - joyye
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 135 - joyye
+- name: 🇨🇦 加拿大 (Canada) 93 - joyye
   type: vmess
   server: 178.93.212.143
   port: 1270
@@ -1445,7 +1009,198 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 136 - joyye
+- name: 🇨🇦 加拿大 (Canada) 94 - joyye
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 95 - joyye
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 96 - joyye
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 97 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 98 - joyye
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 99 - joyye
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 100 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 101 - joyye
+  type: vmess
+  server: 178.93.212.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 102 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 103 - joyye
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 104 - joyye
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 105 - joyye
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 106 - joyye
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 107 - joyye
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 108 - joyye
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 109 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 110 - joyye
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 111 - joyye
+  type: ss
+  server: 192.99.151.230
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 112 - joyye
   type: vmess
   server: 178.93.212.24
   port: 11371
@@ -1456,29 +1211,82 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 137 - joyye
+- name: 🇨🇦 加拿大 (Canada) 113 - joyye
   type: vmess
-  server: 178.93.212.107
-  port: 1270
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 114 - joyye
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 138 - joyye
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 115 - joyye
   type: vmess
-  server: 178.93.212.233
-  port: 1270
+  server: 178.93.212.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 139 - joyye
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 116 - joyye
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 117 - joyye
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 118 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 119 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 120 - joyye
   type: vmess
   server: 178.93.212.125
   port: 1270
@@ -1489,9 +1297,212 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 121 - joyye
+  type: vmess
+  server: 178.93.212.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 122 - joyye
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 123 - joyye
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 124 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 125 - joyye
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 126 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 127 - joyye
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 128 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 129 - joyye
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 130 - joyye
+  type: ss
+  server: 51.222.141.125
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 131 - joyye
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 132 - joyye
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 133 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 134 - joyye
+  type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 135 - joyye
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 136 - joyye
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 137 - joyye
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 138 - joyye
+  type: vmess
+  server: 178.93.212.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 139 - joyye
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 140 - joyye
   type: vmess
-  server: 178.93.212.233
+  server: 178.93.212.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1502,17 +1513,18 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 141 - joyye
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 142 - joyye
   type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -1532,19 +1544,28 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 144 - joyye
   type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 145 - joyye
   type: vmess
-  server: 178.93.212.222
-  port: 11371
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 146 - joyye
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1552,21 +1573,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 146 - joyye
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 147 - joyye
   type: vmess
-  server: 178.93.212.107
-  port: 1270
+  server: 178.93.212.96
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1586,6 +1596,17 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 149 - joyye
   type: vmess
+  server: 178.93.212.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 150 - joyye
+  type: vmess
   server: 178.93.212.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1595,9 +1616,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 150 - joyye
+- name: 🇨🇦 加拿大 (Canada) 151 - joyye
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.168
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1606,10 +1627,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 151 - joyye
+- name: 🇨🇦 加拿大 (Canada) 152 - joyye
   type: vmess
-  server: 178.93.212.159
-  port: 11371
+  server: 178.93.212.98
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1617,40 +1638,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 152 - joyye
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 153 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 154 - joyye
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 155 - joyye
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -1660,9 +1648,31 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 154 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 155 - joyye
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 156 - joyye
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.123
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1673,7 +1683,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 157 - joyye
   type: vmess
-  server: 178.93.212.224
+  server: 178.93.212.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1681,11 +1691,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 158 - joyye
   type: vmess
-  server: 178.93.212.132
-  port: 11371
+  server: 178.93.212.125
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1695,7 +1705,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 159 - joyye
   type: vmess
-  server: 178.93.212.24
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1706,7 +1716,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 160 - joyye
   type: vmess
-  server: 178.93.212.231
+  server: 178.93.212.222
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1716,8 +1726,15 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 161 - joyye
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 162 - joyye
   type: vmess
-  server: 178.93.212.222
+  server: 178.93.212.231
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1726,9 +1743,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 162 - joyye
+- name: 🇨🇦 加拿大 (Canada) 163 - joyye
   type: vmess
-  server: 178.93.212.116
+  server: 178.93.212.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1737,7 +1754,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 163 - joyye
+- name: 🇨🇦 加拿大 (Canada) 164 - joyye
   type: vmess
   server: 178.93.212.114
   port: 11371
@@ -1748,43 +1765,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 164 - joyye
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 165 - joyye
   type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 166 - joyye
   type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 167 - joyye
   type: vmess
-  server: 178.93.212.105
-  port: 11371
+  server: 178.93.212.233
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1794,19 +1798,19 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 168 - joyye
   type: vmess
-  server: 178.93.212.51
-  port: 11371
+  server: 178.93.212.116
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 169 - joyye
   type: vmess
-  server: 178.93.212.78
-  port: 11371
+  server: 178.93.212.80
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1816,7 +1820,17 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 170 - joyye
   type: vmess
-  server: 178.93.212.143
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 171 - joyye
+  type: vmess
+  server: 178.93.212.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1825,21 +1839,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 171 - joyye
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 172 - joyye
   type: vmess
-  server: 178.93.212.71
-  port: 1270
+  server: 178.93.212.168
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1849,7 +1852,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 173 - joyye
   type: vmess
-  server: 178.93.212.71
+  server: 178.93.212.80
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1860,27 +1863,6 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 174 - joyye
   type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 175 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 176 - joyye
-  type: vmess
   server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -1889,6 +1871,28 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 175 - joyye
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 176 - joyye
+  type: vmess
+  server: 178.93.212.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 177 - joyye
   type: vmess
   server: 178.93.212.168
@@ -1902,18 +1906,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 178 - joyye
   type: vmess
-  server: 178.93.212.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 179 - joyye
-  type: vmess
-  server: 178.93.212.78
+  server: 178.93.212.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1922,9 +1915,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 179 - joyye
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 180 - joyye
   type: vmess
-  server: 178.93.212.222
+  server: 178.93.212.150
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1935,7 +1939,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 181 - joyye
   type: vmess
-  server: 178.93.212.150
+  server: 178.93.212.222
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1946,7 +1950,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 182 - joyye
   type: vmess
-  server: 178.93.212.24
+  server: 178.93.212.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1957,7 +1961,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 183 - joyye
   type: vmess
-  server: 178.93.212.116
+  server: 178.93.212.224
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1968,7 +1972,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 184 - joyye
   type: vmess
-  server: 178.93.212.78
+  server: 178.93.212.222
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1976,11 +1980,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 185 - joyye
   type: vmess
-  server: 178.93.212.141
-  port: 11371
+  server: 178.93.212.116
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1990,7 +1994,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 186 - joyye
   type: vmess
-  server: 178.93.212.71
+  server: 178.93.212.170
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1998,147 +2002,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇨🇦 加拿大 (Canada) 187 - joyye
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 188 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 189 - joyye
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 190 - joyye
-  type: vmess
-  server: 178.93.212.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 191 - joyye
-  type: vmess
-  server: 178.93.212.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 192 - joyye
-  type: vmess
-  server: 178.93.212.224
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 193 - joyye
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 194 - joyye
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 195 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 196 - joyye
-  type: vmess
-  server: 178.93.212.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 197 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 198 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 199 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 200 - joyye
   type: vmess
   server: 178.93.212.24
   port: 11371
@@ -2149,10 +2014,149 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇦 加拿大 (Canada) 188 - joyye
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 189 - joyye
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 190 - joyye
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 191 - joyye
+  type: vmess
+  server: 178.93.212.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 192 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 193 - joyye
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 194 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 195 - joyye
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 196 - joyye
+  type: vmess
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 197 - joyye
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 198 - joyye
+  type: vmess
+  server: 178.93.212.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 199 - joyye
+  type: vmess
+  server: 178.93.212.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 200 - joyye
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 201 - joyye
   type: vmess
-  server: 178.93.212.159
-  port: 11371
+  server: 178.93.212.116
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -2162,8 +2166,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 202 - joyye
   type: vmess
-  server: 178.93.212.98
-  port: 1270
+  server: 178.93.212.168
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -2184,18 +2188,19 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 204 - joyye
   type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 205 - joyye
   type: vmess
-  server: 178.93.212.141
-  port: 11371
+  server: 178.93.212.170
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -2205,7 +2210,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 206 - joyye
   type: vmess
-  server: 178.93.212.98
+  server: 178.93.212.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2216,7 +2221,7 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 207 - joyye
   type: vmess
-  server: 178.93.212.114
+  server: 178.93.212.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2227,8 +2232,8 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 208 - joyye
   type: vmess
-  server: 178.93.212.168
-  port: 11371
+  server: 178.93.212.170
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -2238,103 +2243,6 @@ proxies:
   servername: ''
 - name: 🇨🇦 加拿大 (Canada) 209 - joyye
   type: vmess
-  server: 178.93.212.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 210 - joyye
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 211 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 212 - joyye
-  type: vmess
-  server: 178.93.212.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 213 - joyye
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 214 - joyye
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 215 - joyye
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 216 - joyye
-  type: vmess
-  server: 178.93.212.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 217 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 218 - joyye
-  type: vmess
   server: 178.93.212.195
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -2343,104 +2251,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 219 - joyye
-  type: vmess
-  server: 178.93.212.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 220 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 221 - joyye
-  type: vmess
-  server: 178.93.212.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 222 - joyye
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 223 - joyye
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 224 - joyye
-  type: vmess
-  server: 178.93.212.222
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 225 - joyye
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 226 - joyye
-  type: vmess
-  server: 178.93.212.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 227 - joyye
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: 178.93.212.195
 proxy-groups:
 - name: PROXIES
   type: select
@@ -2655,24 +2466,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 207 - joyye
   - 🇨🇦 加拿大 (Canada) 208 - joyye
   - 🇨🇦 加拿大 (Canada) 209 - joyye
-  - 🇨🇦 加拿大 (Canada) 210 - joyye
-  - 🇨🇦 加拿大 (Canada) 211 - joyye
-  - 🇨🇦 加拿大 (Canada) 212 - joyye
-  - 🇨🇦 加拿大 (Canada) 213 - joyye
-  - 🇨🇦 加拿大 (Canada) 214 - joyye
-  - 🇨🇦 加拿大 (Canada) 215 - joyye
-  - 🇨🇦 加拿大 (Canada) 216 - joyye
-  - 🇨🇦 加拿大 (Canada) 217 - joyye
-  - 🇨🇦 加拿大 (Canada) 218 - joyye
-  - 🇨🇦 加拿大 (Canada) 219 - joyye
-  - 🇨🇦 加拿大 (Canada) 220 - joyye
-  - 🇨🇦 加拿大 (Canada) 221 - joyye
-  - 🇨🇦 加拿大 (Canada) 222 - joyye
-  - 🇨🇦 加拿大 (Canada) 223 - joyye
-  - 🇨🇦 加拿大 (Canada) 224 - joyye
-  - 🇨🇦 加拿大 (Canada) 225 - joyye
-  - 🇨🇦 加拿大 (Canada) 226 - joyye
-  - 🇨🇦 加拿大 (Canada) 227 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -2887,23 +2680,5 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 207 - joyye
   - 🇨🇦 加拿大 (Canada) 208 - joyye
   - 🇨🇦 加拿大 (Canada) 209 - joyye
-  - 🇨🇦 加拿大 (Canada) 210 - joyye
-  - 🇨🇦 加拿大 (Canada) 211 - joyye
-  - 🇨🇦 加拿大 (Canada) 212 - joyye
-  - 🇨🇦 加拿大 (Canada) 213 - joyye
-  - 🇨🇦 加拿大 (Canada) 214 - joyye
-  - 🇨🇦 加拿大 (Canada) 215 - joyye
-  - 🇨🇦 加拿大 (Canada) 216 - joyye
-  - 🇨🇦 加拿大 (Canada) 217 - joyye
-  - 🇨🇦 加拿大 (Canada) 218 - joyye
-  - 🇨🇦 加拿大 (Canada) 219 - joyye
-  - 🇨🇦 加拿大 (Canada) 220 - joyye
-  - 🇨🇦 加拿大 (Canada) 221 - joyye
-  - 🇨🇦 加拿大 (Canada) 222 - joyye
-  - 🇨🇦 加拿大 (Canada) 223 - joyye
-  - 🇨🇦 加拿大 (Canada) 224 - joyye
-  - 🇨🇦 加拿大 (Canada) 225 - joyye
-  - 🇨🇦 加拿大 (Canada) 226 - joyye
-  - 🇨🇦 加拿大 (Canada) 227 - joyye
 rules:
 - MATCH,PROXIES
