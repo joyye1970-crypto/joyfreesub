@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - joyye",
+        "🇧🇩 BD 02 - joyye",
+        "🇧🇩 BD 03 - joyye",
+        "🇧🇩 BD 04 - joyye",
+        "🇧🇩 BD 05 - joyye",
+        "🇧🇩 BD 06 - joyye",
+        "🇧🇩 BD 07 - joyye",
+        "🇧🇩 BD 08 - joyye",
+        "🇧🇩 BD 09 - joyye"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - joyye",
+        "🇧🇩 BD 02 - joyye",
+        "🇧🇩 BD 03 - joyye",
+        "🇧🇩 BD 04 - joyye",
+        "🇧🇩 BD 05 - joyye",
+        "🇧🇩 BD 06 - joyye",
+        "🇧🇩 BD 07 - joyye",
+        "🇧🇩 BD 08 - joyye",
+        "🇧🇩 BD 09 - joyye"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
