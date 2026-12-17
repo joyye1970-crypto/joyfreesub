@@ -6,18 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - joyye",
-        "🌐 其他地区 (Other) 02 - joyye",
-        "🌐 其他地区 (Other) 03 - joyye"
+        "🇱🇹 LT 01 - joyye",
+        "🇱🇹 LT 02 - joyye",
+        "🇱🇹 LT 03 - joyye",
+        "🇱🇹 LT 04 - joyye"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - joyye",
-        "🌐 其他地区 (Other) 02 - joyye",
-        "🌐 其他地区 (Other) 03 - joyye"
+        "🇱🇹 LT 01 - joyye",
+        "🇱🇹 LT 02 - joyye",
+        "🇱🇹 LT 03 - joyye",
+        "🇱🇹 LT 04 - joyye"
       ],
       "url": "https://www.google.com/generate_204"
     },
