@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - joyye"
+        "🇭🇷 HR 01 - joyye",
+        "🇭🇷 HR 02 - joyye"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - joyye"
+        "🇭🇷 HR 01 - joyye",
+        "🇭🇷 HR 02 - joyye"
       ],
       "url": "https://www.google.com/generate_204"
     },
