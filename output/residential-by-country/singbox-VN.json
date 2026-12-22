@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - joyye"
+        "🇻🇳 VN 01 (家宽) - joyye",
+        "🇻🇳 VN 02 (家宽) - joyye"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - joyye"
+        "🇻🇳 VN 01 (家宽) - joyye",
+        "🇻🇳 VN 02 (家宽) - joyye"
       ],
       "url": "https://www.google.com/generate_204"
     },
