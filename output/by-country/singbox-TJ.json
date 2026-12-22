@@ -6,28 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - joyye",
-        "🇹🇯 TJ 02 - joyye",
-        "🇹🇯 TJ 03 - joyye",
-        "🇹🇯 TJ 04 - joyye",
-        "🇹🇯 TJ 05 - joyye",
-        "🇹🇯 TJ 06 - joyye",
-        "🇹🇯 TJ 07 - joyye",
-        "🇹🇯 TJ 08 - joyye"
+        "🇹🇯 TJ 01 - joyye"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - joyye",
-        "🇹🇯 TJ 02 - joyye",
-        "🇹🇯 TJ 03 - joyye",
-        "🇹🇯 TJ 04 - joyye",
-        "🇹🇯 TJ 05 - joyye",
-        "🇹🇯 TJ 06 - joyye",
-        "🇹🇯 TJ 07 - joyye",
-        "🇹🇯 TJ 08 - joyye"
+        "🇹🇯 TJ 01 - joyye"
       ],
       "url": "https://www.google.com/generate_204"
     },
