@@ -49,28 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 05 - joyye
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 06 - joyye
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 07 - joyye
   type: ss
   server: 95.134.118.18
   port: 19999
@@ -87,8 +65,6 @@ proxy-groups:
   - 🇱🇰 LK 03 - joyye
   - 🇱🇰 LK 04 - joyye
   - 🇱🇰 LK 05 - joyye
-  - 🇱🇰 LK 06 - joyye
-  - 🇱🇰 LK 07 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +75,5 @@ proxy-groups:
   - 🇱🇰 LK 03 - joyye
   - 🇱🇰 LK 04 - joyye
   - 🇱🇰 LK 05 - joyye
-  - 🇱🇰 LK 06 - joyye
-  - 🇱🇰 LK 07 - joyye
 rules:
 - MATCH,PROXIES
