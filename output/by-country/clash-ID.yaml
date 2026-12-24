@@ -5,35 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - joyye
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: icook.tw
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇮🇩 ID 02 - joyye
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.8
-- name: 🇮🇩 ID 03 - joyye
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 04 - joyye
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -44,6 +29,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 03 - joyye
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 04 - joyye
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - joyye
   type: vmess
   server: 87.229.48.8
@@ -65,11 +72,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇩 ID 07 - joyye
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,8 +108,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 10 - joyye
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -120,7 +127,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

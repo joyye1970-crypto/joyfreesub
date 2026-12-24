@@ -17,17 +17,6 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 02 - joyye
   type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 03 - joyye
-  type: vmess
   server: 217.119.143.8
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,6 +26,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇵🇭 PH 03 - joyye
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇭 PH 04 - joyye
   type: vmess
   server: 217.119.143.8
@@ -47,19 +43,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 05 - joyye
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 06 - joyye
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -70,6 +55,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 06 - joyye
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇭 PH 07 - joyye
   type: vmess
   server: 217.119.143.8
@@ -83,17 +75,6 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 08 - joyye
   type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.119.143.8
-- name: 🇵🇭 PH 09 - joyye
-  type: vmess
   server: 217.119.143.10
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -102,19 +83,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 10 - joyye
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 11 - joyye
+  servername: None
+- name: 🇵🇭 PH 09 - joyye
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -125,13 +95,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇵🇭 PH 12 - joyye
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 PH 10 - joyye
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 11 - joyye
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 12 - joyye
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇵🇭 PH 13 - joyye
   type: vmess
   server: 217.119.143.8
@@ -142,70 +138,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇭 PH 14 - joyye
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.119.143.10
-- name: 🇵🇭 PH 15 - joyye
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 16 - joyye
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 17 - joyye
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇵🇭 PH 18 - joyye
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇵🇭 PH 19 - joyye
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 20 - joyye
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -235,12 +169,6 @@ proxy-groups:
   - 🇵🇭 PH 12 - joyye
   - 🇵🇭 PH 13 - joyye
   - 🇵🇭 PH 14 - joyye
-  - 🇵🇭 PH 15 - joyye
-  - 🇵🇭 PH 16 - joyye
-  - 🇵🇭 PH 17 - joyye
-  - 🇵🇭 PH 18 - joyye
-  - 🇵🇭 PH 19 - joyye
-  - 🇵🇭 PH 20 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -260,11 +188,5 @@ proxy-groups:
   - 🇵🇭 PH 12 - joyye
   - 🇵🇭 PH 13 - joyye
   - 🇵🇭 PH 14 - joyye
-  - 🇵🇭 PH 15 - joyye
-  - 🇵🇭 PH 16 - joyye
-  - 🇵🇭 PH 17 - joyye
-  - 🇵🇭 PH 18 - joyye
-  - 🇵🇭 PH 19 - joyye
-  - 🇵🇭 PH 20 - joyye
 rules:
 - MATCH,PROXIES
