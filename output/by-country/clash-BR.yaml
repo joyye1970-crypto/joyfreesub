@@ -6,6 +6,126 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - joyye
   type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 02 - joyye
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 03 - joyye
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 04 - joyye
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 05 - joyye
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 06 - joyye
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 07 - joyye
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 08 - joyye
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 09 - joyye
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 10 - joyye
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 11 - joyye
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 12 - joyye
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 13 - joyye
+  type: vmess
   server: 103.14.27.207
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,21 +135,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 02 - joyye
-  type: ss
-  server: 103.14.27.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 03 - joyye
+- name: 🇧🇷 BR 14 - joyye
   type: ss
   server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 04 - joyye
+- name: 🇧🇷 BR 15 - joyye
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -45,6 +158,17 @@ proxy-groups:
   - 🇧🇷 BR 02 - joyye
   - 🇧🇷 BR 03 - joyye
   - 🇧🇷 BR 04 - joyye
+  - 🇧🇷 BR 05 - joyye
+  - 🇧🇷 BR 06 - joyye
+  - 🇧🇷 BR 07 - joyye
+  - 🇧🇷 BR 08 - joyye
+  - 🇧🇷 BR 09 - joyye
+  - 🇧🇷 BR 10 - joyye
+  - 🇧🇷 BR 11 - joyye
+  - 🇧🇷 BR 12 - joyye
+  - 🇧🇷 BR 13 - joyye
+  - 🇧🇷 BR 14 - joyye
+  - 🇧🇷 BR 15 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +178,16 @@ proxy-groups:
   - 🇧🇷 BR 02 - joyye
   - 🇧🇷 BR 03 - joyye
   - 🇧🇷 BR 04 - joyye
+  - 🇧🇷 BR 05 - joyye
+  - 🇧🇷 BR 06 - joyye
+  - 🇧🇷 BR 07 - joyye
+  - 🇧🇷 BR 08 - joyye
+  - 🇧🇷 BR 09 - joyye
+  - 🇧🇷 BR 10 - joyye
+  - 🇧🇷 BR 11 - joyye
+  - 🇧🇷 BR 12 - joyye
+  - 🇧🇷 BR 13 - joyye
+  - 🇧🇷 BR 14 - joyye
+  - 🇧🇷 BR 15 - joyye
 rules:
 - MATCH,PROXIES
