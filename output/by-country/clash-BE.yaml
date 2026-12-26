@@ -6,28 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - joyye
   type: vmess
-  server: 82.152.192.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.233
-- name: 🇧🇪 BE 02 - joyye
-  type: vmess
-  server: 82.152.192.45
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 03 - joyye
-  type: vmess
   server: 82.152.192.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,36 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.225
-- name: 🇧🇪 BE 04 - joyye
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 05 - joyye
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.110
-- name: 🇧🇪 BE 06 - joyye
-  type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 07 - joyye
+- name: 🇧🇪 BE 02 - joyye
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -77,20 +26,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.118
-- name: 🇧🇪 BE 08 - joyye
+- name: 🇧🇪 BE 03 - joyye
   type: vmess
-  server: 82.152.192.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.151
-- name: 🇧🇪 BE 09 - joyye
-  type: vmess
-  server: 188.191.111.28
+  server: 82.152.192.209
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -98,8 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 10 - joyye
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 04 - joyye
   type: vmess
   server: 82.152.192.21
   port: 11371
@@ -110,9 +48,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.21
-- name: 🇧🇪 BE 11 - joyye
+- name: 🇧🇪 BE 05 - joyye
   type: vmess
-  server: 82.152.192.167
+  server: 188.191.111.56
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -120,10 +58,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 12 - joyye
+  servername: ''
+- name: 🇧🇪 BE 06 - joyye
   type: vmess
-  server: 188.191.111.58
+  server: 188.191.111.36
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 07 - joyye
+  type: vmess
+  server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -131,19 +80,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇪 BE 13 - joyye
-  type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: 82.152.192.233
+- name: 🇧🇪 BE 08 - joyye
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 14 - joyye
+- name: 🇧🇪 BE 09 - joyye
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -154,18 +99,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.161
-- name: 🇧🇪 BE 15 - joyye
-  type: vmess
-  server: 188.191.111.18
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 16 - joyye
+- name: 🇧🇪 BE 10 - joyye
   type: vmess
   server: 188.191.111.38
   port: 1270
@@ -175,7 +109,95 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
+- name: 🇧🇪 BE 11 - joyye
+  type: vmess
+  server: 82.152.192.223
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 12 - joyye
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 13 - joyye
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - joyye
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.110
+- name: 🇧🇪 BE 15 - joyye
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - joyye
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.79
+- name: 🇧🇪 BE 17 - joyye
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.8
+- name: 🇧🇪 BE 18 - joyye
+  type: vmess
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.94
 proxy-groups:
 - name: PROXIES
   type: select
@@ -197,6 +219,8 @@ proxy-groups:
   - 🇧🇪 BE 14 - joyye
   - 🇧🇪 BE 15 - joyye
   - 🇧🇪 BE 16 - joyye
+  - 🇧🇪 BE 17 - joyye
+  - 🇧🇪 BE 18 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -218,5 +242,7 @@ proxy-groups:
   - 🇧🇪 BE 14 - joyye
   - 🇧🇪 BE 15 - joyye
   - 🇧🇪 BE 16 - joyye
+  - 🇧🇪 BE 17 - joyye
+  - 🇧🇪 BE 18 - joyye
 rules:
 - MATCH,PROXIES
