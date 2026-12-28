@@ -5,25 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - joyye
-  type: ss
-  server: 149.88.106.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 02 - joyye
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 03 - joyye
-  type: vmess
-  server: 91.124.168.8
+  server: 178.83.114.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,18 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 04 - joyye
-  type: vmess
-  server: 178.83.114.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 05 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 02 - joyye
   type: vmess
   server: 15.235.212.184
   port: 1270
@@ -54,10 +26,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 03 - joyye
+  type: vmess
+  server: 149.88.106.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 04 - joyye
+  type: ss
+  server: 178.83.114.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 05 - joyye
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 06 - joyye
   type: vmess
-  server: 158.173.142.208
-  port: 1270
+  server: 178.83.114.42
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -78,8 +79,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 08 - joyye
   type: vmess
-  server: 149.88.106.76
-  port: 1270
+  server: 178.83.114.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -89,8 +90,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 09 - joyye
   type: vmess
-  server: 149.88.107.39
-  port: 1270
+  server: 178.83.114.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -100,7 +101,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 10 - joyye
   type: vmess
-  server: 149.88.107.35
+  server: 178.83.114.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -111,27 +112,15 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 11 - joyye
   type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 12 - joyye
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.142.208
-- name: 🇸🇬 新加坡 (Singapore) 13 - joyye
   type: vmess
   server: 178.83.114.87
   port: 11371
@@ -142,39 +131,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 13 - joyye
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 14 - joyye
-  type: vmess
-  server: 149.88.106.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
 - name: 🇸🇬 新加坡 (Singapore) 15 - joyye
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 16 - joyye
   type: ss
-  server: 149.88.107.42
+  server: 149.88.107.49
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇬 新加坡 (Singapore) 16 - joyye
+  type: vless
+  server: 104.19.0.1
+  port: 443
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 - name: 🇸🇬 新加坡 (Singapore) 17 - joyye
   type: vmess
-  server: 178.83.114.89
-  port: 1270
+  server: 178.83.114.60
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -183,20 +187,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 18 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 19 - joyye
   type: vmess
-  server: 178.83.114.96
-  port: 11371
+  server: 91.124.168.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -206,8 +206,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 20 - joyye
   type: vmess
-  server: 149.88.106.83
-  port: 1270
+  server: 91.124.168.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -216,31 +216,23 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 21 - joyye
-  type: vmess
-  server: 149.88.107.44
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 141.193.213.20
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: specialforces.asia
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: specialforces.asia
 - name: 🇸🇬 新加坡 (Singapore) 22 - joyye
   type: vmess
-  server: 178.83.114.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 23 - joyye
-  type: vmess
-  server: 178.83.114.69
-  port: 11371
+  server: 149.88.107.41
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -248,9 +240,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 23 - joyye
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 24 - joyye
   type: vmess
-  server: 149.88.106.68
+  server: 149.88.107.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -261,7 +263,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 25 - joyye
   type: vmess
-  server: 178.83.114.71
+  server: 178.83.114.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -272,7 +274,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 26 - joyye
   type: vmess
-  server: 178.83.114.17
+  server: 149.88.106.76
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -283,7 +285,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 27 - joyye
   type: vmess
-  server: 178.83.114.33
+  server: 91.124.168.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -294,8 +296,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 28 - joyye
   type: vmess
-  server: 91.124.168.15
-  port: 11371
+  server: 178.83.114.71
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -304,21 +306,49 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 29 - joyye
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  type: ss
+  server: 149.88.107.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 30 - joyye
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 31 - joyye
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 32 - joyye
+  type: vless
+  server: 141.193.213.21
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: specialforces.asia
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: 213.35.126.38
-- name: 🇸🇬 新加坡 (Singapore) 30 - joyye
+      Host: specialforces.asia
+- name: 🇸🇬 新加坡 (Singapore) 33 - joyye
   type: vmess
-  server: 178.83.114.60
+  server: 178.83.114.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -327,62 +357,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 31 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 34 - joyye
   type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 32 - joyye
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 33 - joyye
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-- name: 🇸🇬 新加坡 (Singapore) 34 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 35 - joyye
   type: ss
-  server: 91.124.168.9
+  server: 158.173.142.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 35 - joyye
-  type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 36 - joyye
   type: vmess
-  server: 91.124.168.6
+  server: 178.83.114.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -393,35 +387,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 37 - joyye
   type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 38 - joyye
-  type: ss
-  server: 149.88.107.50
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 39 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 40 - joyye
-  type: vmess
-  server: 178.83.114.53
+  server: 149.88.107.51
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -430,7 +396,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 41 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 38 - joyye
   type: vmess
   server: 178.83.114.69
   port: 11371
@@ -441,324 +407,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 42 - joyye
-  type: ss
-  server: sg.sth-outline.giize.com
-  port: 1081
-  cipher: chacha20-ietf-poly1305
-  password: tH22Oz05qY9EBrezezABIA
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 43 - joyye
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 44 - joyye
-  type: ss
-  server: 149.88.107.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 45 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.124.168.8
-- name: 🇸🇬 新加坡 (Singapore) 46 - joyye
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 47 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 48 - joyye
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 49 - joyye
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 50 - joyye
-  type: vless
-  server: time.is
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 51 - joyye
-  type: vmess
-  server: 178.83.114.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 52 - joyye
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 53 - joyye
-  type: vless
-  server: 172.66.0.172
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 54 - joyye
-  type: vmess
-  server: 149.88.107.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 55 - joyye
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 56 - joyye
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 57 - joyye
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 58 - joyye
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 59 - joyye
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 60 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 61 - joyye
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 62 - joyye
-  type: vless
-  server: 104.17.3.81
-  port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nautica-cff.kloningstrife002.workers.dev
-  network: ws
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 63 - joyye
-  type: vmess
-  server: 178.83.114.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 64 - joyye
-  type: vmess
-  server: 149.88.107.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 65 - joyye
-  type: vmess
-  server: 178.83.114.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 66 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 67 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 68 - joyye
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 69 - joyye
-  type: vless
-  server: 104.16.180.112
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 70 - joyye
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 71 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 39 - joyye
   type: vmess
   server: 91.124.168.15
   port: 11371
@@ -769,200 +418,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 72 - joyye
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 73 - joyye
-  type: vmess
-  server: 15.235.212.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 15.235.212.184
-- name: 🇸🇬 新加坡 (Singapore) 74 - joyye
-  type: vmess
-  server: 158.173.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 75 - joyye
-  type: vless
-  server: news.zoom.us
-  port: 2096
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: specialforces.asia
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-- name: 🇸🇬 新加坡 (Singapore) 76 - joyye
-  type: vmess
-  server: 15.235.212.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 77 - joyye
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 78 - joyye
-  type: vmess
-  server: 178.83.114.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 79 - joyye
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 80 - joyye
-  type: vless
-  server: 172.66.214.132
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 81 - joyye
-  type: vmess
-  server: 149.88.106.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 82 - joyye
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 83 - joyye
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 84 - joyye
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 85 - joyye
-  type: vmess
-  server: 149.88.107.41
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 86 - joyye
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 87 - joyye
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 88 - joyye
-  type: vmess
-  server: 149.88.106.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 89 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 40 - joyye
   type: vmess
   server: 91.124.168.15
   port: 11371
@@ -973,19 +429,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 91.124.168.15
-- name: 🇸🇬 新加坡 (Singapore) 90 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 41 - joyye
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 91 - joyye
-  type: vmess
-  server: 149.88.107.42
+  server: 15.235.212.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -993,73 +439,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 92 - joyye
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 93 - joyye
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 94 - joyye
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 95 - joyye
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 96 - joyye
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 97 - joyye
-  type: vmess
-  server: 178.83.114.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 98 - joyye
+  servername: 15.235.212.184
+- name: 🇸🇬 新加坡 (Singapore) 42 - joyye
   type: vmess
   server: 149.88.107.41
   port: 1270
@@ -1070,16 +451,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 99 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 43 - joyye
   type: ss
-  server: 158.173.142.9
+  server: 149.88.107.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 100 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 44 - joyye
   type: vmess
-  server: 149.88.107.51
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 45 - joyye
+  type: vmess
+  server: 178.83.114.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 46 - joyye
+  type: vmess
+  server: 178.83.114.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1088,7 +491,257 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 101 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 47 - joyye
+  type: vmess
+  server: 178.83.114.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 48 - joyye
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 49 - joyye
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 50 - joyye
+  type: vless
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- name: 🇸🇬 新加坡 (Singapore) 51 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 52 - joyye
+  type: vmess
+  server: 178.83.114.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 53 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.142.208
+- name: 🇸🇬 新加坡 (Singapore) 54 - joyye
+  type: vmess
+  server: 178.83.114.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 55 - joyye
+  type: vmess
+  server: 149.88.107.39
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 56 - joyye
+  type: vmess
+  server: 91.124.168.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 57 - joyye
+  type: ss
+  server: 149.88.107.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 58 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 59 - joyye
+  type: vmess
+  server: 178.83.114.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 60 - joyye
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 61 - joyye
+  type: vless
+  server: 142.91.98.98
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: m.zoom.us
+- name: 🇸🇬 新加坡 (Singapore) 62 - joyye
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 63 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 64 - joyye
+  type: vmess
+  server: 91.124.168.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.124.168.8
+- name: 🇸🇬 新加坡 (Singapore) 65 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 66 - joyye
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 67 - joyye
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 68 - joyye
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 69 - joyye
+  type: ss
+  server: 149.88.107.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 70 - joyye
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 71 - joyye
   type: vmess
   server: 158.173.142.8
   port: 1270
@@ -1099,27 +752,79 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇬 新加坡 (Singapore) 102 - joyye
-  type: vmess
-  server: 91.124.168.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 103 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 72 - joyye
   type: ss
-  server: 158.173.142.209
+  server: 149.88.106.70
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 104 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 73 - joyye
   type: vmess
-  server: 178.83.114.114
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 74 - joyye
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 75 - joyye
+  type: vmess
+  server: 178.83.114.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 76 - joyye
+  type: vmess
+  server: 149.88.107.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 77 - joyye
+  type: vmess
+  server: 91.124.168.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 78 - joyye
+  type: vless
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- name: 🇸🇬 新加坡 (Singapore) 79 - joyye
+  type: vmess
+  server: 178.83.114.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1128,7 +833,222 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 105 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 80 - joyye
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 81 - joyye
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 82 - joyye
+  type: vmess
+  server: 178.83.114.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 83 - joyye
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 84 - joyye
+  type: ss
+  server: 91.124.168.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 85 - joyye
+  type: vless
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- name: 🇸🇬 新加坡 (Singapore) 86 - joyye
+  type: vmess
+  server: 178.83.114.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 87 - joyye
+  type: ss
+  server: 91.124.168.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 88 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 89 - joyye
+  type: vless
+  server: 141.193.213.21
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: specialforces.asia
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: specialforces.asia
+- name: 🇸🇬 新加坡 (Singapore) 90 - joyye
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 91 - joyye
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 92 - joyye
+  type: vless
+  server: 141.193.213.20
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: specialforces.asia
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: specialforces.asia
+- name: 🇸🇬 新加坡 (Singapore) 93 - joyye
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 94 - joyye
+  type: vmess
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 95 - joyye
+  type: vmess
+  server: 91.124.168.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 96 - joyye
+  type: vmess
+  server: 149.88.107.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 97 - joyye
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 98 - joyye
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 99 - joyye
+  type: vmess
+  server: 91.124.168.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 100 - joyye
   type: vless
   server: 158.178.233.216
   port: 443
@@ -1141,7 +1061,29 @@ proxies:
     path: /
     headers:
       Host: 158.178.233.216
-- name: 🇸🇬 新加坡 (Singapore) 106 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 101 - joyye
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 102 - joyye
+  type: vmess
+  server: 149.88.107.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 103 - joyye
   type: vmess
   server: 178.83.114.62
   port: 1270
@@ -1152,41 +1094,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 107 - joyye
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 108 - joyye
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 109 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 104 - joyye
   type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 110 - joyye
-  type: ss
-  server: 149.88.106.69
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 111 - joyye
-  type: vmess
-  server: 178.83.114.24
+  server: 178.83.114.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1195,9 +1105,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 112 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 105 - joyye
+  type: ss
+  server: 15.235.212.184
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 106 - joyye
+  type: ss
+  server: 178.83.114.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 107 - joyye
   type: vmess
-  server: 178.83.114.44
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 108 - joyye
+  type: vmess
+  server: 158.173.142.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1206,6 +1141,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 109 - joyye
+  type: vmess
+  server: 149.88.106.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 110 - joyye
+  type: vmess
+  server: 178.83.114.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 111 - joyye
+  type: vmess
+  server: 178.83.114.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 112 - joyye
+  type: vless
+  server: 103.106.229.177
+  port: 21001
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇸🇬 新加坡 (Singapore) 113 - joyye
   type: vmess
   server: 149.88.23.207
@@ -1218,18 +1198,7 @@ proxies:
   skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 114 - joyye
   type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 115 - joyye
-  type: vmess
-  server: 149.88.23.202
+  server: 149.88.23.207
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -1237,7 +1206,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 116 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 115 - joyye
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -1247,14 +1216,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 117 - joyye
-  type: ss
-  server: 149.88.107.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 118 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 116 - joyye
   type: vless
   server: 158.178.233.216
   port: 443
@@ -1267,97 +1229,7 @@ proxies:
     path: /
     headers:
       Host: 158.178.233.216
-- name: 🇸🇬 新加坡 (Singapore) 119 - joyye
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-- name: 🇸🇬 新加坡 (Singapore) 120 - joyye
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 121 - joyye
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 122 - joyye
-  type: vmess
-  server: 91.124.168.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 123 - joyye
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 124 - joyye
-  type: vmess
-  server: 91.124.168.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 125 - joyye
-  type: vmess
-  server: 149.88.106.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 126 - joyye
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 127 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 117 - joyye
   type: vmess
   server: 178.83.114.42
   port: 11371
@@ -1368,7 +1240,69 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 128 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 118 - joyye
+  type: vmess
+  server: 149.88.106.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 119 - joyye
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 120 - joyye
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 121 - joyye
+  type: vmess
+  server: 149.88.106.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 122 - joyye
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 123 - joyye
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 124 - joyye
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -1378,10 +1312,54 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 125 - joyye
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 126 - joyye
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 127 - joyye
+  type: vmess
+  server: 149.88.107.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 128 - joyye
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 129 - joyye
   type: vmess
-  server: 178.83.114.60
-  port: 11371
+  server: 178.83.114.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1391,8 +1369,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 130 - joyye
   type: vmess
-  server: 178.83.114.87
-  port: 11371
+  server: 158.173.142.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1413,310 +1391,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 132 - joyye
   type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 133 - joyye
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 134 - joyye
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 135 - joyye
-  type: vless
-  server: xx.jimobenpao.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 136 - joyye
-  type: vmess
-  server: 178.83.114.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 137 - joyye
-  type: vmess
-  server: 178.83.114.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 138 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 139 - joyye
-  type: vmess
-  server: 91.124.168.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 140 - joyye
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 141 - joyye
-  type: ss
-  server: 149.88.107.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 142 - joyye
-  type: ss
-  server: 178.83.114.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 143 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 144 - joyye
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 145 - joyye
-  type: vless
-  server: specialforces.asia
-  port: 443
-  uuid: ced310d4-b55a-484a-a048-7d5151347c55
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: m.zoom.us
-- name: 🇸🇬 新加坡 (Singapore) 146 - joyye
-  type: vless
-  server: 217.142.185.237
-  port: 2053
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 217.142.185.237
-- name: 🇸🇬 新加坡 (Singapore) 147 - joyye
-  type: ss
-  server: 178.83.114.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 148 - joyye
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 149 - joyye
-  type: vless
-  server: icook.tw
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 150 - joyye
-  type: vmess
-  server: 178.83.114.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 151 - joyye
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 152 - joyye
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 153 - joyye
-  type: ss
-  server: 149.88.107.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 154 - joyye
-  type: vmess
-  server: 149.88.107.54
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 155 - joyye
-  type: vless
-  server: 104.17.187.57
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: 🇸🇬 新加坡 (Singapore) 156 - joyye
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 157 - joyye
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 158 - joyye
-  type: vmess
-  server: 149.88.106.70
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 159 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 160 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 161 - joyye
-  type: vmess
   server: 178.83.114.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1726,26 +1400,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 162 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 133 - joyye
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 163 - joyye
-  type: ss
-  server: 149.88.106.80
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 164 - joyye
-  type: vmess
-  server: 178.83.114.53
+  server: 178.83.114.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1754,75 +1411,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 165 - joyye
-  type: vless
-  server: 217.142.185.237
-  port: 2053
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 217.142.185.237
-- name: 🇸🇬 新加坡 (Singapore) 166 - joyye
-  type: vmess
-  server: 91.124.168.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 167 - joyye
-  type: vless
-  server: 217.142.185.237
-  port: 2053
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 217.142.185.237
-- name: 🇸🇬 新加坡 (Singapore) 168 - joyye
-  type: vless
-  server: 158.178.233.216
-  port: 443
-  uuid: 1b03a5f0-46c7-4e33-a019-6412935d58ef
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 158.178.233.216
-- name: 🇸🇬 新加坡 (Singapore) 169 - joyye
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 170 - joyye
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 171 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 134 - joyye
   type: vmess
   server: 149.88.106.68
   port: 1270
@@ -1833,63 +1422,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 172 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 135 - joyye
   type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 173 - joyye
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 174 - joyye
-  type: vmess
-  server: 91.124.168.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 175 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 176 - joyye
-  type: vmess
-  server: 149.88.106.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 177 - joyye
-  type: vmess
-  server: 178.83.114.51
+  server: 178.83.114.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1898,125 +1433,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 178 - joyye
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 179 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 136 - joyye
+  type: vless
+  server: 217.142.185.237
+  port: 2053
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 180 - joyye
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- name: 🇸🇬 新加坡 (Singapore) 137 - joyye
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 181 - joyye
+  servername: m.zoom.us
+- name: 🇸🇬 新加坡 (Singapore) 138 - joyye
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 182 - joyye
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 183 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 184 - joyye
-  type: vmess
-  server: 149.88.107.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 185 - joyye
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 186 - joyye
-  type: ss
-  server: 15.235.212.184
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 187 - joyye
-  type: ss
-  server: 91.124.168.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 188 - joyye
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 189 - joyye
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 190 - joyye
-  type: vmess
-  server: 178.83.114.33
+  server: 178.83.114.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2025,7 +1466,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 191 - joyye
+- name: 🇸🇬 新加坡 (Singapore) 139 - joyye
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 140 - joyye
   type: vmess
   server: 91.124.168.6
   port: 11371
@@ -2035,7 +1487,63 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.124.168.6
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 141 - joyye
+  type: vmess
+  server: 178.83.114.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 142 - joyye
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 143 - joyye
+  type: vless
+  server: 213.35.126.38
+  port: 443
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- name: 🇸🇬 新加坡 (Singapore) 144 - joyye
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 145 - joyye
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -2186,52 +1694,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 143 - joyye
   - 🇸🇬 新加坡 (Singapore) 144 - joyye
   - 🇸🇬 新加坡 (Singapore) 145 - joyye
-  - 🇸🇬 新加坡 (Singapore) 146 - joyye
-  - 🇸🇬 新加坡 (Singapore) 147 - joyye
-  - 🇸🇬 新加坡 (Singapore) 148 - joyye
-  - 🇸🇬 新加坡 (Singapore) 149 - joyye
-  - 🇸🇬 新加坡 (Singapore) 150 - joyye
-  - 🇸🇬 新加坡 (Singapore) 151 - joyye
-  - 🇸🇬 新加坡 (Singapore) 152 - joyye
-  - 🇸🇬 新加坡 (Singapore) 153 - joyye
-  - 🇸🇬 新加坡 (Singapore) 154 - joyye
-  - 🇸🇬 新加坡 (Singapore) 155 - joyye
-  - 🇸🇬 新加坡 (Singapore) 156 - joyye
-  - 🇸🇬 新加坡 (Singapore) 157 - joyye
-  - 🇸🇬 新加坡 (Singapore) 158 - joyye
-  - 🇸🇬 新加坡 (Singapore) 159 - joyye
-  - 🇸🇬 新加坡 (Singapore) 160 - joyye
-  - 🇸🇬 新加坡 (Singapore) 161 - joyye
-  - 🇸🇬 新加坡 (Singapore) 162 - joyye
-  - 🇸🇬 新加坡 (Singapore) 163 - joyye
-  - 🇸🇬 新加坡 (Singapore) 164 - joyye
-  - 🇸🇬 新加坡 (Singapore) 165 - joyye
-  - 🇸🇬 新加坡 (Singapore) 166 - joyye
-  - 🇸🇬 新加坡 (Singapore) 167 - joyye
-  - 🇸🇬 新加坡 (Singapore) 168 - joyye
-  - 🇸🇬 新加坡 (Singapore) 169 - joyye
-  - 🇸🇬 新加坡 (Singapore) 170 - joyye
-  - 🇸🇬 新加坡 (Singapore) 171 - joyye
-  - 🇸🇬 新加坡 (Singapore) 172 - joyye
-  - 🇸🇬 新加坡 (Singapore) 173 - joyye
-  - 🇸🇬 新加坡 (Singapore) 174 - joyye
-  - 🇸🇬 新加坡 (Singapore) 175 - joyye
-  - 🇸🇬 新加坡 (Singapore) 176 - joyye
-  - 🇸🇬 新加坡 (Singapore) 177 - joyye
-  - 🇸🇬 新加坡 (Singapore) 178 - joyye
-  - 🇸🇬 新加坡 (Singapore) 179 - joyye
-  - 🇸🇬 新加坡 (Singapore) 180 - joyye
-  - 🇸🇬 新加坡 (Singapore) 181 - joyye
-  - 🇸🇬 新加坡 (Singapore) 182 - joyye
-  - 🇸🇬 新加坡 (Singapore) 183 - joyye
-  - 🇸🇬 新加坡 (Singapore) 184 - joyye
-  - 🇸🇬 新加坡 (Singapore) 185 - joyye
-  - 🇸🇬 新加坡 (Singapore) 186 - joyye
-  - 🇸🇬 新加坡 (Singapore) 187 - joyye
-  - 🇸🇬 新加坡 (Singapore) 188 - joyye
-  - 🇸🇬 新加坡 (Singapore) 189 - joyye
-  - 🇸🇬 新加坡 (Singapore) 190 - joyye
-  - 🇸🇬 新加坡 (Singapore) 191 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -2382,51 +1844,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 143 - joyye
   - 🇸🇬 新加坡 (Singapore) 144 - joyye
   - 🇸🇬 新加坡 (Singapore) 145 - joyye
-  - 🇸🇬 新加坡 (Singapore) 146 - joyye
-  - 🇸🇬 新加坡 (Singapore) 147 - joyye
-  - 🇸🇬 新加坡 (Singapore) 148 - joyye
-  - 🇸🇬 新加坡 (Singapore) 149 - joyye
-  - 🇸🇬 新加坡 (Singapore) 150 - joyye
-  - 🇸🇬 新加坡 (Singapore) 151 - joyye
-  - 🇸🇬 新加坡 (Singapore) 152 - joyye
-  - 🇸🇬 新加坡 (Singapore) 153 - joyye
-  - 🇸🇬 新加坡 (Singapore) 154 - joyye
-  - 🇸🇬 新加坡 (Singapore) 155 - joyye
-  - 🇸🇬 新加坡 (Singapore) 156 - joyye
-  - 🇸🇬 新加坡 (Singapore) 157 - joyye
-  - 🇸🇬 新加坡 (Singapore) 158 - joyye
-  - 🇸🇬 新加坡 (Singapore) 159 - joyye
-  - 🇸🇬 新加坡 (Singapore) 160 - joyye
-  - 🇸🇬 新加坡 (Singapore) 161 - joyye
-  - 🇸🇬 新加坡 (Singapore) 162 - joyye
-  - 🇸🇬 新加坡 (Singapore) 163 - joyye
-  - 🇸🇬 新加坡 (Singapore) 164 - joyye
-  - 🇸🇬 新加坡 (Singapore) 165 - joyye
-  - 🇸🇬 新加坡 (Singapore) 166 - joyye
-  - 🇸🇬 新加坡 (Singapore) 167 - joyye
-  - 🇸🇬 新加坡 (Singapore) 168 - joyye
-  - 🇸🇬 新加坡 (Singapore) 169 - joyye
-  - 🇸🇬 新加坡 (Singapore) 170 - joyye
-  - 🇸🇬 新加坡 (Singapore) 171 - joyye
-  - 🇸🇬 新加坡 (Singapore) 172 - joyye
-  - 🇸🇬 新加坡 (Singapore) 173 - joyye
-  - 🇸🇬 新加坡 (Singapore) 174 - joyye
-  - 🇸🇬 新加坡 (Singapore) 175 - joyye
-  - 🇸🇬 新加坡 (Singapore) 176 - joyye
-  - 🇸🇬 新加坡 (Singapore) 177 - joyye
-  - 🇸🇬 新加坡 (Singapore) 178 - joyye
-  - 🇸🇬 新加坡 (Singapore) 179 - joyye
-  - 🇸🇬 新加坡 (Singapore) 180 - joyye
-  - 🇸🇬 新加坡 (Singapore) 181 - joyye
-  - 🇸🇬 新加坡 (Singapore) 182 - joyye
-  - 🇸🇬 新加坡 (Singapore) 183 - joyye
-  - 🇸🇬 新加坡 (Singapore) 184 - joyye
-  - 🇸🇬 新加坡 (Singapore) 185 - joyye
-  - 🇸🇬 新加坡 (Singapore) 186 - joyye
-  - 🇸🇬 新加坡 (Singapore) 187 - joyye
-  - 🇸🇬 新加坡 (Singapore) 188 - joyye
-  - 🇸🇬 新加坡 (Singapore) 189 - joyye
-  - 🇸🇬 新加坡 (Singapore) 190 - joyye
-  - 🇸🇬 新加坡 (Singapore) 191 - joyye
 rules:
 - MATCH,PROXIES

@@ -12,6 +12,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇿 NZ 02 - joyye
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿 NZ 03 - joyye
   type: vmess
   server: 151.241.36.8
   port: 1270
@@ -22,7 +29,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.241.36.8
-- name: 🇳🇿 NZ 03 - joyye
+- name: 🇳🇿 NZ 04 - joyye
   type: vmess
   server: 151.241.36.15
   port: 11371
@@ -33,7 +40,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.241.36.15
-- name: 🇳🇿 NZ 04 - joyye
+- name: 🇳🇿 NZ 05 - joyye
   type: vmess
   server: 62.93.164.113
   port: 1270
@@ -53,6 +60,7 @@ proxy-groups:
   - 🇳🇿 NZ 02 - joyye
   - 🇳🇿 NZ 03 - joyye
   - 🇳🇿 NZ 04 - joyye
+  - 🇳🇿 NZ 05 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +70,6 @@ proxy-groups:
   - 🇳🇿 NZ 02 - joyye
   - 🇳🇿 NZ 03 - joyye
   - 🇳🇿 NZ 04 - joyye
+  - 🇳🇿 NZ 05 - joyye
 rules:
 - MATCH,PROXIES
