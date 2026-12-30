@@ -5,36 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - joyye
-  type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 02 - joyye
-  type: ss
-  server: 149.7.16.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 03 - joyye
-  type: ss
-  server: 38.114.120.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 04 - joyye
-  type: ss
-  server: 172.99.190.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 05 - joyye
   type: vmess
-  server: 149.7.16.66
+  server: 38.114.120.100
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,17 +15,52 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 06 - joyye
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇬🇧 英国 (United Kingdom) 02 - joyye
+  type: ss
+  server: 172.99.190.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 07 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 03 - joyye
   type: vmess
   server: 87.83.1.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 04 - joyye
+  type: ss
+  server: 38.114.120.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 05 - joyye
+  type: vmess
+  server: 212.135.82.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 06 - joyye
+  type: ss
+  server: 149.7.16.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 07 - joyye
+  type: vmess
+  server: 87.82.61.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -64,25 +71,14 @@ proxies:
   servername: None
 - name: 🇬🇧 英国 (United Kingdom) 08 - joyye
   type: ss
-  server: 172.99.190.19
+  server: 142.202.51.120
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 09 - joyye
   type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 10 - joyye
-  type: vmess
-  server: 172.99.190.137
+  server: 87.83.1.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -90,194 +86,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.1.24
+- name: 🇬🇧 英国 (United Kingdom) 10 - joyye
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.17
 - name: 🇬🇧 英国 (United Kingdom) 11 - joyye
   type: ss
-  server: 172.99.190.149
+  server: 172.99.190.21
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 12 - joyye
-  type: vmess
-  server: 83.245.45.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇬🇧 英国 (United Kingdom) 13 - joyye
-  type: ss
-  server: 142.202.51.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 14 - joyye
-  type: ss
-  server: 87.82.61.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 15 - joyye
-  type: ss
-  server: 38.114.120.191
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 16 - joyye
-  type: vmess
-  server: 87.82.61.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 17 - joyye
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.60
-- name: 🇬🇧 英国 (United Kingdom) 18 - joyye
-  type: ss
-  server: 198.244.212.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 19 - joyye
-  type: ss
-  server: 172.99.190.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 20 - joyye
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 21 - joyye
-  type: vmess
-  server: 149.7.16.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 22 - joyye
-  type: ss
-  server: 38.114.120.41
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 23 - joyye
-  type: vmess
-  server: 149.7.16.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 24 - joyye
-  type: ss
-  server: 198.244.167.155
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 25 - joyye
-  type: vmess
-  server: 83.245.45.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 83.245.45.8
-- name: 🇬🇧 英国 (United Kingdom) 26 - joyye
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 27 - joyye
-  type: ss
-  server: 172.99.190.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 28 - joyye
-  type: ss
-  server: 149.7.16.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 29 - joyye
-  type: vmess
-  server: 158.173.134.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.134.208
-- name: 🇬🇧 英国 (United Kingdom) 30 - joyye
-  type: ss
-  server: 38.114.120.100
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 31 - joyye
-  type: ss
-  server: 142.202.51.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 32 - joyye
-  type: vmess
-  server: 87.82.61.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.35
-- name: 🇬🇧 英国 (United Kingdom) 33 - joyye
   type: vless
   server: 51.24.252.205
   port: 443
@@ -291,9 +126,52 @@ proxies:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
     headers:
       Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 34 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 14 - joyye
+  type: ss
+  server: 149.7.16.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 15 - joyye
   type: vmess
-  server: 87.82.61.114
+  server: 149.7.16.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 16 - joyye
+  type: ss
+  server: 172.99.190.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 17 - joyye
+  type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 18 - joyye
+  type: ss
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 19 - joyye
+  type: vmess
+  server: 38.114.120.181
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -302,9 +180,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 35 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 20 - joyye
   type: vmess
-  server: 149.7.16.32
+  server: 149.7.16.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -313,27 +191,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 36 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 21 - joyye
   type: ss
-  server: 172.99.190.13
+  server: 38.114.120.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 37 - joyye
-  type: vmess
-  server: 87.83.1.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇬🇧 英国 (United Kingdom) 22 - joyye
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  tls: true
+- name: 🇬🇧 英国 (United Kingdom) 23 - joyye
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 38 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 24 - joyye
   type: vmess
-  server: 38.114.120.100
+  server: 87.82.61.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -342,7 +224,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 39 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 25 - joyye
+  type: vmess
+  server: 149.7.16.30
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 26 - joyye
+  type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 27 - joyye
+  type: vmess
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.125
+- name: 🇬🇧 英国 (United Kingdom) 28 - joyye
   type: vmess
   server: 158.173.134.208
   port: 1270
@@ -353,9 +264,88 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 40 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 29 - joyye
   type: vmess
-  server: 87.83.1.6
+  server: 87.83.1.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇬🇧 英国 (United Kingdom) 30 - joyye
+  type: vmess
+  server: 87.83.1.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 31 - joyye
+  type: ss
+  server: 87.82.61.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 32 - joyye
+  type: ss
+  server: 172.99.190.252
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 33 - joyye
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 34 - joyye
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws94-bffb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 35 - joyye
+  type: vmess
+  server: 149.7.16.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 36 - joyye
+  type: vmess
+  server: 87.82.61.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 37 - joyye
+  type: vmess
+  server: 87.82.61.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -364,31 +354,63 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 41 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 38 - joyye
+  type: vmess
+  server: 87.82.61.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.71
+- name: 🇬🇧 英国 (United Kingdom) 39 - joyye
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rockdash113.argonaft2.online
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: 🇬🇧 英国 (United Kingdom) 40 - joyye
   type: ss
-  server: 142.202.51.94
+  server: 172.99.190.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 42 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 41 - joyye
   type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  server: 172.99.190.137
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 57.129.132.223
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 42 - joyye
+  type: vmess
+  server: 158.173.134.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.134.208
 - name: 🇬🇧 英国 (United Kingdom) 43 - joyye
   type: ss
-  server: 158.173.134.209
+  server: 57.129.130.176
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -402,108 +424,33 @@ proxies:
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 45 - joyye
   type: ss
-  server: 142.202.51.112
+  server: 198.244.202.121
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 46 - joyye
-  type: vmess
-  server: 87.82.61.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 198.244.178.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 47 - joyye
   type: ss
-  server: 198.244.178.215
+  server: 172.99.190.240
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 48 - joyye
-  type: vmess
-  server: 87.82.61.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 198.244.167.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 49 - joyye
-  type: ss
-  server: 172.99.190.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 50 - joyye
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 51 - joyye
-  type: vmess
-  server: 149.7.16.30
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 52 - joyye
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 53 - joyye
-  type: ss
-  server: 38.114.120.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 54 - joyye
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 55 - joyye
-  type: ss
-  server: 149.7.16.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 56 - joyye
   type: vmess
   server: 149.7.16.228
   port: 1270
@@ -513,135 +460,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 57 - joyye
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 58 - joyye
-  type: vmess
-  server: 87.82.61.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.98
-- name: 🇬🇧 英国 (United Kingdom) 59 - joyye
-  type: vmess
-  server: 149.7.16.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 60 - joyye
-  type: vmess
-  server: 38.114.120.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 61 - joyye
-  type: ss
-  server: 198.244.213.46
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 62 - joyye
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 63 - joyye
-  type: ss
-  server: 172.99.190.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 64 - joyye
-  type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 65 - joyye
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 66 - joyye
-  type: vmess
-  server: 87.85.245.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.85.245.8
-- name: 🇬🇧 英国 (United Kingdom) 67 - joyye
-  type: vmess
-  server: 87.82.61.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.24
-- name: 🇬🇧 英国 (United Kingdom) 68 - joyye
-  type: vmess
-  server: 87.82.61.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 69 - joyye
-  type: ss
-  server: 198.244.202.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 70 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 50 - joyye
   type: vmess
   server: 87.82.61.60
   port: 11371
@@ -651,17 +471,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 71 - joyye
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 72 - joyye
+  servername: 87.82.61.60
+- name: 🇬🇧 英国 (United Kingdom) 51 - joyye
   type: vmess
-  server: 87.82.61.71
+  server: 149.7.16.241
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -669,141 +482,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.71
-- name: 🇬🇧 英国 (United Kingdom) 73 - joyye
-  type: vmess
-  server: 87.82.61.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.17
-- name: 🇬🇧 英国 (United Kingdom) 74 - joyye
-  type: ss
-  server: 38.114.120.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 75 - joyye
-  type: vmess
-  server: 87.83.1.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇬🇧 英国 (United Kingdom) 76 - joyye
-  type: vmess
-  server: 87.82.61.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.125
-- name: 🇬🇧 英国 (United Kingdom) 77 - joyye
-  type: vmess
-  server: 212.135.83.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 78 - joyye
-  type: ss
-  server: 142.202.51.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 79 - joyye
-  type: vmess
-  server: 87.83.1.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.24
-- name: 🇬🇧 英国 (United Kingdom) 80 - joyye
-  type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 81 - joyye
-  type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.85.245.6
-- name: 🇬🇧 英国 (United Kingdom) 82 - joyye
-  type: ss
-  server: 198.244.202.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 83 - joyye
-  type: ss
-  server: 149.7.16.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 84 - joyye
-  type: vmess
-  server: 87.82.61.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.6
-- name: 🇬🇧 英国 (United Kingdom) 85 - joyye
-  type: ss
-  server: 172.99.190.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 86 - joyye
-  type: ss
-  server: 149.7.16.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 87 - joyye
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 88 - joyye
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 52 - joyye
   type: vmess
   server: 87.82.61.87
   port: 11371
@@ -814,7 +494,76 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.61.87
-- name: 🇬🇧 英国 (United Kingdom) 89 - joyye
+- name: 🇬🇧 英国 (United Kingdom) 53 - joyye
+  type: ss
+  server: 149.7.16.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 54 - joyye
+  type: vmess
+  server: 87.85.245.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.85.245.6
+- name: 🇬🇧 英国 (United Kingdom) 55 - joyye
+  type: vmess
+  server: 38.114.120.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 56 - joyye
+  type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.24
+- name: 🇬🇧 英国 (United Kingdom) 57 - joyye
+  type: vmess
+  server: 87.82.61.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.98
+- name: 🇬🇧 英国 (United Kingdom) 58 - joyye
+  type: vmess
+  server: 87.83.1.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 59 - joyye
+  type: ss
+  server: 82.38.31.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 60 - joyye
   type: vless
   server: 51.24.252.205
   port: 443
@@ -827,10 +576,268 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
     headers:
-      Host: '%2F%3FTELEGRAM--BYA--CHANEL---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM'
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 61 - joyye
+  type: ss
+  server: 38.114.120.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 62 - joyye
+  type: vmess
+  server: 212.135.83.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 63 - joyye
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 64 - joyye
+  type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 65 - joyye
+  type: ss
+  server: 142.202.51.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 66 - joyye
+  type: ss
+  server: 142.202.51.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 67 - joyye
+  type: ss
+  server: 198.244.212.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 68 - joyye
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 69 - joyye
+  type: ss
+  server: 172.99.190.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 70 - joyye
+  type: ss
+  server: 142.202.51.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 71 - joyye
+  type: ss
+  server: 38.114.120.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 72 - joyye
+  type: ss
+  server: 142.202.51.12
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 73 - joyye
+  type: vmess
+  server: 87.82.61.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 74 - joyye
+  type: ss
+  server: 149.7.16.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 75 - joyye
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws94-bffb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 76 - joyye
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.69
+- name: 🇬🇧 英国 (United Kingdom) 77 - joyye
+  type: ss
+  server: 198.244.213.46
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 78 - joyye
+  type: vmess
+  server: 87.82.61.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.6
+- name: 🇬🇧 英国 (United Kingdom) 79 - joyye
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 80 - joyye
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 81 - joyye
+  type: vmess
+  server: 142.202.51.47
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 82 - joyye
+  type: vmess
+  server: 87.82.61.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 83 - joyye
+  type: ss
+  server: 87.82.61.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 84 - joyye
+  type: ss
+  server: 38.114.120.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 85 - joyye
+  type: ss
+  server: 158.173.134.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 86 - joyye
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rockdash113.argonaft2.online
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: 🇬🇧 英国 (United Kingdom) 87 - joyye
+  type: vmess
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 88 - joyye
+  type: vmess
+  server: 87.85.245.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.85.245.8
+- name: 🇬🇧 英国 (United Kingdom) 89 - joyye
+  type: ss
+  server: 38.114.120.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 90 - joyye
   type: vmess
-  server: 87.82.61.78
+  server: 87.85.245.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -849,110 +856,31 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇬🇧 英国 (United Kingdom) 92 - joyye
-  type: vmess
-  server: 87.83.1.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 198.244.202.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.8
 - name: 🇬🇧 英国 (United Kingdom) 93 - joyye
   type: ss
-  server: 172.99.190.240
+  server: 158.173.134.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 94 - joyye
   type: ss
-  server: 172.99.190.209
+  server: 172.99.190.137
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 95 - joyye
-  type: ss
-  server: 38.114.120.15
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 96 - joyye
-  type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rockdash113.argonaft2.online
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-- name: 🇬🇧 英国 (United Kingdom) 97 - joyye
-  type: ss
-  server: 38.114.120.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 98 - joyye
-  type: ss
-  server: 38.114.120.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 99 - joyye
-  type: ss
-  server: 57.129.130.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 100 - joyye
   type: vmess
-  server: 38.114.120.181
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 101 - joyye
-  type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.69
-- name: 🇬🇧 英国 (United Kingdom) 102 - joyye
-  type: vmess
-  server: 212.135.82.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 103 - joyye
-  type: vmess
-  server: 149.7.16.241
+  server: 149.7.16.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -961,28 +889,41 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 104 - joyye
-  type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇬🇧 英国 (United Kingdom) 96 - joyye
+  type: ss
+  server: 172.99.190.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 105 - joyye
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇬🇧 英国 (United Kingdom) 97 - joyye
+  type: ss
+  server: 198.244.167.155
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 98 - joyye
+  type: ss
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 99 - joyye
+  type: ss
+  server: 142.202.51.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 100 - joyye
+  type: ss
+  server: 38.114.120.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1088,11 +1029,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 98 - joyye
   - 🇬🇧 英国 (United Kingdom) 99 - joyye
   - 🇬🇧 英国 (United Kingdom) 100 - joyye
-  - 🇬🇧 英国 (United Kingdom) 101 - joyye
-  - 🇬🇧 英国 (United Kingdom) 102 - joyye
-  - 🇬🇧 英国 (United Kingdom) 103 - joyye
-  - 🇬🇧 英国 (United Kingdom) 104 - joyye
-  - 🇬🇧 英国 (United Kingdom) 105 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1198,10 +1134,5 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 98 - joyye
   - 🇬🇧 英国 (United Kingdom) 99 - joyye
   - 🇬🇧 英国 (United Kingdom) 100 - joyye
-  - 🇬🇧 英国 (United Kingdom) 101 - joyye
-  - 🇬🇧 英国 (United Kingdom) 102 - joyye
-  - 🇬🇧 英国 (United Kingdom) 103 - joyye
-  - 🇬🇧 英国 (United Kingdom) 104 - joyye
-  - 🇬🇧 英国 (United Kingdom) 105 - joyye
 rules:
 - MATCH,PROXIES
