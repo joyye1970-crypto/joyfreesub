@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - joyye
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 02 - joyye
   type: vmess
   server: 87.229.48.6
@@ -35,17 +35,6 @@ proxies:
   udp: true
 - name: 🇮🇩 ID 04 - joyye
   type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 05 - joyye
-  type: vmess
   server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,10 +44,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 06 - joyye
+- name: 🇮🇩 ID 05 - joyye
   type: vmess
   server: 87.229.48.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 06 - joyye
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -79,8 +79,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 08 - joyye
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -90,29 +90,29 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 09 - joyye
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 87.229.48.15
 - name: 🇮🇩 ID 10 - joyye
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇩 ID 11 - joyye
   type: vmess
-  server: 87.229.48.8
+  server: 87.229.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -123,17 +123,6 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 12 - joyye
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 13 - joyye
-  type: vmess
   server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -142,8 +131,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 14 - joyye
+  servername: ''
+- name: 🇮🇩 ID 13 - joyye
   type: vmess
   server: 87.229.48.17
   port: 1270
@@ -154,9 +143,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 15 - joyye
+- name: 🇮🇩 ID 14 - joyye
   type: vmess
   server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 15 - joyye
+  type: vmess
+  server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -167,7 +167,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 16 - joyye
   type: vmess
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -175,11 +175,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 17 - joyye
   type: vmess
-  server: 87.229.48.15
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -189,15 +189,26 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 18 - joyye
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇮🇩 ID 19 - joyye
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -221,6 +232,7 @@ proxy-groups:
   - 🇮🇩 ID 16 - joyye
   - 🇮🇩 ID 17 - joyye
   - 🇮🇩 ID 18 - joyye
+  - 🇮🇩 ID 19 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -244,5 +256,6 @@ proxy-groups:
   - 🇮🇩 ID 16 - joyye
   - 🇮🇩 ID 17 - joyye
   - 🇮🇩 ID 18 - joyye
+  - 🇮🇩 ID 19 - joyye
 rules:
 - MATCH,PROXIES
