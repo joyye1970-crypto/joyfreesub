@@ -12,13 +12,6 @@ proxies:
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 - name: 🇿🇦 ZA 02 - joyye
-  type: ss
-  server: 4.221.64.204
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: hUkuHKtNk4EGWFfU
-  udp: true
-- name: 🇿🇦 ZA 03 - joyye
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -29,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇿🇦 ZA 04 - joyye
+- name: 🇿🇦 ZA 03 - joyye
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -40,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 05 - joyye
+- name: 🇿🇦 ZA 04 - joyye
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -60,7 +53,6 @@ proxy-groups:
   - 🇿🇦 ZA 02 - joyye
   - 🇿🇦 ZA 03 - joyye
   - 🇿🇦 ZA 04 - joyye
-  - 🇿🇦 ZA 05 - joyye
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,6 +62,5 @@ proxy-groups:
   - 🇿🇦 ZA 02 - joyye
   - 🇿🇦 ZA 03 - joyye
   - 🇿🇦 ZA 04 - joyye
-  - 🇿🇦 ZA 05 - joyye
 rules:
 - MATCH,PROXIES
